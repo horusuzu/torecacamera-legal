@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>トレカ相場カメラ - プライバシーポリシー</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --color-bg: #f5f4fb;
+      --color-surface: #ffffff;
+      --color-text: #201f2b;
+      --color-text-muted: #5c5a6e;
+      --color-accent: #4b3f8f;
+      --color-border: #e2dff0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--color-bg);
+      color: var(--color-text);
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+      line-height: 1.8;
+    }
+    header {
+      background: var(--color-surface);
+      border-bottom: 1px solid var(--color-border);
+      padding: 1.25rem 1.5rem;
+    }
+    header .brand {
+      max-width: 720px;
+      margin: 0 auto;
+      font-weight: 700;
+      font-size: 1.05rem;
+    }
+    nav {
+      max-width: 720px;
+      margin: 0.5rem auto 0;
+      display: flex;
+      gap: 1rem;
+      font-size: 0.9rem;
+    }
+    nav a { color: var(--color-accent); text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem 4rem;
+    }
+    h1 {
+      font-size: 1.6rem;
+      margin-bottom: 0.25rem;
+    }
+    .updated {
+      color: var(--color-text-muted);
+      font-size: 0.85rem;
+      margin-bottom: 2rem;
+    }
+    section {
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: 12px;
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 1.25rem;
+    }
+    h2 {
+      font-size: 1.05rem;
+      margin-top: 0;
+      color: var(--color-accent);
+    }
+    ul { padding-left: 1.25rem; margin: 0.5rem 0; }
+    li { margin-bottom: 0.4rem; }
+    .highlight {
+      background: #efecfa;
+      border: 1px solid #d8d2ef;
+      border-radius: 10px;
+      padding: 1rem 1.25rem;
+      margin-bottom: 1.25rem;
+    }
+    .highlight h2 { margin-top: 0; }
+    footer {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 0 1.5rem 3rem;
+      color: var(--color-text-muted);
+      font-size: 0.85rem;
+    }
+    footer a { color: var(--color-accent); }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0.5rem 0;
+      font-size: 0.92rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 0.5rem 0.6rem;
+      border-bottom: 1px solid var(--color-border);
+      vertical-align: top;
+    }
+    th { color: var(--color-text-muted); font-weight: 600; width: 40%; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">トレカ相場カメラ</div>
+    <nav>
+      <a href="privacy.html">プライバシーポリシー</a>
+      <a href="terms.html">利用規約</a>
+      <a href="index.html">サポート</a>
+    </nav>
+  </header>
+  <main>
+    <h1>プライバシーポリシー</h1>
+    <p class="updated">最終改定日: 2026年7月3日</p>
+
+    <p>
+      「トレカ相場カメラ」（以下「本アプリ」）は、運営者 Burning Tribe（以下「運営者」）が提供します。
+      本ポリシーは、本アプリがどのような情報を取り扱うかを説明するものです。
+      本アプリはトレーディングカードを撮影して参考価格帯を確認する相場チェックツールであり、査定・買取を行うものではありません。
+    </p>
+
+    <div class="highlight">
+      <h2>カード撮影画像の取り扱い（最重要）</h2>
+      <ul>
+        <li>ユーザーが撮影・選択したカード画像は、型番・カード名・レアリティ等の構造化情報を抽出するため、Google社が提供するGemini APIに送信されます。この処理は運営者が管理するSupabase Edge Function（サーバー）を経由して行われ、Gemini APIキー自体はアプリ内に保存されません。</li>
+        <li>送信された画像は解析処理のみに利用されます。</li>
+        <li>撮影画像はユーザーの識別情報（匿名認証ID）に紐づけて、運営者が管理するSupabaseの非公開ストレージに保存されます。これはスキャン履歴機能のためのものです。</li>
+        <li>保存された画像・履歴は、アプリ内の履歴削除操作、またはお問い合わせによる削除依頼により削除できます。</li>
+      </ul>
+    </div>
+
+    <section>
+      <h2>収集する情報</h2>
+      <table>
+        <tr><th>情報の種類</th><td>撮影・選択したカード画像、AI解析結果（型番・カード名・レアリティ等）、スキャン履歴、匿名認証ID</td></tr>
+        <tr><th>保存場所</th><td>Supabase（データベース・非公開ストレージ）。処理国はSupabaseが提供するリージョンに準じます。</td></tr>
+        <tr><th>第三者提供</th><td>カード情報解析のためのGoogle Gemini APIへの送信、および決済処理のためのRevenueCatへの提供を除き、第三者への提供は行いません</td></tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>収集しない情報</h2>
+      <ul>
+        <li>氏名・メールアドレス・電話番号などの個人を特定する登録情報は取得しません（ログインは匿名認証のみで、アカウント登録は不要です）。</li>
+        <li>位置情報は取得しません。</li>
+        <li>連絡先・アドレス帳へはアクセスしません。</li>
+        <li>広告目的のトラッキングは行いません（広告SDKは導入していません）。本アプリ内に広告は表示されません。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>参考価格・外部サイトへの導線について</h2>
+      <p>
+        本アプリが表示する価格帯は、TCGdex等の外部データソースから取得した海外市場の参考値を円換算したものであり、実際の取引価格・買取価格を保証するものではありません。
+        メルカリ・ヤフオク・ラクマ・Yahoo!フリマ・Google画像検索等への導線は、各サービスの検索結果ページを開くリンクを生成するのみであり、本アプリがこれらのサイトから情報を自動収集（スクレイピング）することはありません。
+      </p>
+    </section>
+
+    <section>
+      <h2>課金情報の取り扱い</h2>
+      <p>
+        本アプリのプレミアムプラン（月額・年額のサブスクリプション）に関する決済情報は、Apple App Store / Google Playおよび決済基盤として利用しているRevenueCat社によって処理されます。
+        運営者はクレジットカード番号等の決済情報を直接取得・保存しません。
+      </p>
+    </section>
+
+    <section>
+      <h2>データの削除</h2>
+      <p>
+        スキャン履歴・保存画像は、アプリ内の履歴削除操作により削除できます。
+        アカウント自体（匿名認証ID）に紐づくすべてのデータの削除をご希望の場合は、下記の連絡先までお問い合わせください。
+      </p>
+    </section>
+
+    <section>
+      <h2>本ポリシーの変更</h2>
+      <p>
+        法令の変更やサービス内容の変更に伴い、本ポリシーを改定することがあります。重要な変更がある場合はアプリ内でお知らせします。
+      </p>
+    </section>
+
+    <section>
+      <h2>お問い合わせ</h2>
+      <p>
+        本ポリシーに関するお問い合わせは、下記までご連絡ください。<br />
+        運営者: Burning Tribe<br />
+        連絡先メールアドレス: <a href="mailto:burningtribe.apps@gmail.com">burningtribe.apps@gmail.com</a>
+      </p>
+    </section>
+  </main>
+  <footer>
+    &copy; 2026 Burning Tribe. All rights reserved. /
+    <a href="terms.html">利用規約</a> ・
+    <a href="index.html">サポート</a>
+  </footer>
+</body>
+</html>

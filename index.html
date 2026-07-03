@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>トレカ相場カメラ - サポート</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --color-bg: #f5f4fb;
+      --color-surface: #ffffff;
+      --color-text: #201f2b;
+      --color-text-muted: #5c5a6e;
+      --color-accent: #4b3f8f;
+      --color-border: #e2dff0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--color-bg);
+      color: var(--color-text);
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+      line-height: 1.8;
+    }
+    header {
+      background: var(--color-surface);
+      border-bottom: 1px solid var(--color-border);
+      padding: 1.25rem 1.5rem;
+    }
+    header .brand {
+      max-width: 720px;
+      margin: 0 auto;
+      font-weight: 700;
+      font-size: 1.05rem;
+    }
+    nav {
+      max-width: 720px;
+      margin: 0.5rem auto 0;
+      display: flex;
+      gap: 1rem;
+      font-size: 0.9rem;
+    }
+    nav a { color: var(--color-accent); text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem 4rem;
+    }
+    h1 {
+      font-size: 1.6rem;
+      margin-bottom: 0.25rem;
+    }
+    .lead {
+      color: var(--color-text-muted);
+      margin-bottom: 2rem;
+    }
+    details {
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: 12px;
+      padding: 0.9rem 1.25rem;
+      margin-bottom: 0.9rem;
+    }
+    summary {
+      font-weight: 600;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::before {
+      content: "Q";
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 1.5rem;
+      height: 1.5rem;
+      border-radius: 50%;
+      background: var(--color-accent);
+      color: #fff;
+      font-size: 0.8rem;
+      flex-shrink: 0;
+    }
+    details p {
+      margin: 0.75rem 0 0.25rem 2rem;
+      color: var(--color-text);
+    }
+    .contact {
+      background: #efecfa;
+      border: 1px solid #d8d2ef;
+      border-radius: 12px;
+      padding: 1.25rem 1.5rem;
+      margin-top: 2rem;
+    }
+    .contact h2 { margin-top: 0; font-size: 1.05rem; color: var(--color-accent); }
+    footer {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 0 1.5rem 3rem;
+      color: var(--color-text-muted);
+      font-size: 0.85rem;
+    }
+    footer a { color: var(--color-accent); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">トレカ相場カメラ</div>
+    <nav>
+      <a href="privacy.html">プライバシーポリシー</a>
+      <a href="terms.html">利用規約</a>
+      <a href="index.html">サポート</a>
+    </nav>
+  </header>
+  <main>
+    <h1>サポート</h1>
+    <p class="lead">よくあるご質問をまとめています。解決しない場合は、ページ下部の連絡先までお問い合わせください。</p>
+
+    <details>
+      <summary>カードを撮影しても認識できません</summary>
+      <p>
+        通信環境が不安定な場合や、型番（右下の数字）がはっきり写っていない場合に認識が失敗することがあります。
+        Wi-Fiまたは安定した回線に接続のうえ、明るい場所で型番部分が大きく写るように撮影し、再度お試しください。
+        認識に繰り返し失敗する場合は、テキスト検索機能でカード名や型番を直接入力することもできます。
+      </p>
+    </details>
+
+    <details>
+      <summary>認識結果（カード名・型番・レアリティ）が実際と違います</summary>
+      <p>
+        AIによる自動認識は完璧ではなく、カードの状態や照明、印刷バリエーションによって誤認識が発生することがあります。
+        確度が低いと判定された場合は候補確認画面が表示されますので、正しいカードを選択してください。
+        誤認識が続く場合は、アプリ内の「誤認識を報告」ボタンからご連絡ください。
+      </p>
+    </details>
+
+    <details>
+      <summary>表示される価格は買取価格・査定額ですか</summary>
+      <p>
+        いいえ、違います。本アプリが表示するのは海外市場データを参考値として円換算した「参考価格」であり、査定額や買取保証額ではありません。
+        実際の売買価格は、状態・時期・マーケットプレイスの状況により変動します。取引の最終判断はご自身で行ってください。
+      </p>
+    </details>
+
+    <details>
+      <summary>メルカリやヤフオクの実際の出品価格は見られますか</summary>
+      <p>
+        本アプリは各マーケットプレイスの検索結果ページを開くリンクを生成しますが、出品情報の自動取得（スクレイピング）は行っていません。
+        リンクをタップして、各サービス上で実際の出品状況をご確認ください。
+      </p>
+    </details>
+
+    <details>
+      <summary>プレミアムプランの購入を復元する方法を教えてください</summary>
+      <p>
+        設定画面の「購入を復元」ボタンをタップしてください。購入時と同じApple ID（またはGoogleアカウント）でサインインしていれば、プレミアムプランが復元されます。
+        復元できない場合は、購入時のApple ID / Googleアカウントが現在ログイン中のものと一致しているかご確認ください。
+      </p>
+    </details>
+
+    <details>
+      <summary>スキャン回数に制限はありますか</summary>
+      <p>
+        無料プランは1日3回までスキャンでき、毎日リセットされます。履歴も20件まで保存されます。
+        プレミアムプラン（月額・年額）では、スキャン回数・履歴保存件数の制限がなくなります（フェアユース上限あり）。
+      </p>
+    </details>
+
+    <details>
+      <summary>撮影した画像はどこかに保存されますか</summary>
+      <p>
+        カード認識のためGoogleのGemini APIへ一時送信されるほか、スキャン履歴機能のため運営者が管理するSupabaseの非公開ストレージに保存されます。
+        履歴はアプリ内の操作でいつでも削除できます。詳しくは<a href="privacy.html">プライバシーポリシー</a>をご確認ください。
+      </p>
+    </details>
+
+    <div class="contact">
+      <h2>解決しない場合</h2>
+      <p>
+        上記でも解決しない場合は、下記の連絡先まで、発生している症状・端末機種・OSバージョンを添えてご連絡ください。<br />
+        運営: Burning Tribe<br />
+        連絡先メールアドレス: <a href="mailto:burningtribe.apps@gmail.com">burningtribe.apps@gmail.com</a>
+      </p>
+    </div>
+  </main>
+  <footer>
+    &copy; 2026 Burning Tribe. All rights reserved. /
+    <a href="privacy.html">プライバシーポリシー</a> ・
+    <a href="terms.html">利用規約</a>
+  </footer>
+</body>
+</html>
